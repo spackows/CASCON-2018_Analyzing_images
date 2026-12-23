@@ -14,8 +14,9 @@ The sample notebooks and apps expect the classes to be named the same as the tra
 <p>&nbsp;</p>
 
 # Demo of flags sample app
+[https://youtu.be/OpXfZ4Cx02I](https://youtu.be/OpXfZ4Cx02I)
 
-<a href="https://youtu.be/OpXfZ4Cx02I"><img src="../images-of-tools/flags-demo-app.png" width="70%"/></a>
+<img src="../images-of-tools/flags-demo-app.png" width="70%"/>
 
 <p>&nbsp;</p>
 

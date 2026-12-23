@@ -15,7 +15,7 @@ The sample notebooks and apps expect the classes to be named the same as the tra
 
 # Demo of flags sample app
 
-<a href="https://youtu.be/OpXfZ4Cx02I"><img src="https://github.com/IBMDataScience/Watson-Studio-Examples/blob/master/Play-national-anthem-flags/instructions/thumbnail-flags-demo-video.png" width="50%"/></a>
+<a href="https://youtu.be/OpXfZ4Cx02I"><img src="../images-of-tools/flags-demo-app.png" width="70%"/></a>
 
 <p>&nbsp;</p>
 

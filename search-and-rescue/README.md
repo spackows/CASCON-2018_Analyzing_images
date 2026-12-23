@@ -22,8 +22,7 @@ The sample notebooks and apps expect the classes to be named the same as the tra
 <p>&nbsp;</p>
 
 # Demo of search-and-rescue sample app
-**Note:** If you intend to build the sample app and run it for yourself, vewing the demo ruins the surprise!  But if you do not intend to build the app yourself, and are just curious about what it's like.. enjoy:
+[https://youtu.be/lJlr_iyUhck](https://youtu.be/lJlr_iyUhck)
 
-[https://cascon-2018-workshop-demo-search-and-rescue.mybluemix.net/](https://cascon-2018-workshop-demo-search-and-rescue.mybluemix.net/)
-
+<img src="../images-of-tools/water-consumption-demo.png" width="90%" />
 

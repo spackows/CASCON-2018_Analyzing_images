@@ -3,6 +3,16 @@ This repo contains material for a workshop at CASCON, on Monday, October 29, 201
 [**Building AI models with IBM Watson Studio**](https://www-01.ibm.com/ibm/cas/cascon/workshop.jsp)
 <p>&nbsp;</p>
 
+In this workshop, you can build one or more of four sample apps:
+- Flag detection app ([demo video](https://youtu.be/OpXfZ4Cx02I))
+- Farm animal water consumption app ([demo video](https://youtu.be/lJlr_iyUhck))
+- Search and rescue app ([demo video](https://youtu.be/MbfYNncjO8Q))
+- Cat translator ([demo video](https://youtu.be/H8ueLJdd6v4))
+
+<img src="images-of-tools/four-sample-apps.png" width="60%"/>
+
+<p>&nbsp;</p>
+
 # Presentation slides
 In the workshop we'll be working through these slides:<br/>
 https://github.com/spackows/CASCON-2018_Analyzing_images/blob/master/CASCON-2018_Building-AI_Models-w-Watson-Studio.pdf
